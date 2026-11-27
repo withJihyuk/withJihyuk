@@ -31,7 +31,7 @@ Product Engineer @ Square \
   <summary>github-readme-stats (click me)</summary>
   
 <!--START_SECTION:waka-->
-![Code Time](http://img.shields.io/badge/Code%20Time-1%2C661%20hrs%202%20mins-blue?style=flat)
+![Code Time](http://img.shields.io/badge/Code%20Time-1%2C667%20hrs%2013%20mins-blue?style=flat)
 
 ![Lines of code](https://img.shields.io/badge/%EC%A0%80%EB%8A%94%20%EC%97%AC%ED%83%9C%EA%B9%8C%EC%A7%80%20-1.48%20million%20%EC%A4%84%EC%9D%98%20%EC%BD%94%EB%93%9C%EB%A5%BC%20%EC%9E%91%EC%84%B1%ED%96%88%EC%96%B4%EC%9A%94.-blue?style=flat)
 
@@ -51,22 +51,22 @@ Product Engineer @ Square \
 🕑︎ Timezone: Asia/Seoul
 
 💬 프로그래밍 언어들: 
-Markdown                 9 hrs 38 mins       ███████░░░░░░░░░░░░░░░░░░   26.55 % 
-TypeScript               9 hrs 8 mins        ██████░░░░░░░░░░░░░░░░░░░   25.16 % 
-YAML                     3 hrs 50 mins       ███░░░░░░░░░░░░░░░░░░░░░░   10.57 % 
-Text                     3 hrs               ██░░░░░░░░░░░░░░░░░░░░░░░   08.30 % 
-Other                    2 hrs 33 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   07.06 % 
+TypeScript               8 hrs 56 mins       ████████░░░░░░░░░░░░░░░░░   31.29 % 
+Markdown                 7 hrs 26 mins       ███████░░░░░░░░░░░░░░░░░░   26.03 % 
+YAML                     2 hrs 37 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   09.17 % 
+Text                     2 hrs 23 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   08.38 % 
+Other                    2 hrs 14 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   07.85 % 
 
 🔥 에디터들: 
-Claude Code              32 hrs 53 mins      ███████████████████████░░   90.55 % 
-VS Code                  3 hrs 25 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   09.45 % 
+Claude Code              25 hrs 24 mins      ██████████████████████░░░   89.00 % 
+VS Code                  3 hrs 8 mins        ███░░░░░░░░░░░░░░░░░░░░░░   11.00 % 
 
 💻 운영 체제들: 
-Mac                      36 hrs 19 mins      █████████████████████████   100.00 % 
+Mac                      28 hrs 33 mins      █████████████████████████   100.00 % 
 ```
 
 
- Last Updated on 26/11/2026 01:57:22 UTC
+ Last Updated on 27/11/2026 01:54:59 UTC
 <!--END_SECTION:waka-->
 
 </details>
