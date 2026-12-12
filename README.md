@@ -51,22 +51,22 @@ Product Engineer @ Square \
 🕑︎ Timezone: Asia/Seoul
 
 💬 프로그래밍 언어들: 
-TypeScript               6 hrs 55 mins       █████████░░░░░░░░░░░░░░░░   35.93 % 
-Other                    4 hrs 19 mins       ██████░░░░░░░░░░░░░░░░░░░   22.45 % 
-Markdown                 4 hrs 11 mins       █████░░░░░░░░░░░░░░░░░░░░   21.73 % 
-Text                     1 hr 50 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   09.59 % 
-Kotlin                   48 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   04.23 % 
+TypeScript               4 hrs 32 mins       ███████░░░░░░░░░░░░░░░░░░   29.05 % 
+Other                    4 hrs 12 mins       ███████░░░░░░░░░░░░░░░░░░   26.90 % 
+Markdown                 3 hrs 10 mins       █████░░░░░░░░░░░░░░░░░░░░   20.28 % 
+Text                     1 hr 46 mins        ███░░░░░░░░░░░░░░░░░░░░░░   11.30 % 
+Kotlin                   35 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   03.74 % 
 
 🔥 에디터들: 
-Claude Code              18 hrs 15 mins      ████████████████████████░   94.74 % 
-VS Code                  1 hr                █░░░░░░░░░░░░░░░░░░░░░░░░   05.26 % 
+Claude Code              14 hrs 29 mins      ███████████████████████░░   92.59 % 
+VS Code                  1 hr 9 mins         ██░░░░░░░░░░░░░░░░░░░░░░░   07.41 % 
 
 💻 운영 체제들: 
-Mac                      19 hrs 16 mins      █████████████████████████   100.00 % 
+Mac                      15 hrs 39 mins      █████████████████████████   100.00 % 
 ```
 
 
- Last Updated on 11/12/2026 09:23:52 UTC
+ Last Updated on 12/12/2026 09:54:36 UTC
 <!--END_SECTION:waka-->
 
 </details>
