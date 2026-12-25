@@ -31,17 +31,17 @@ Product Engineer @ Square \
   <summary>github-readme-stats (click me)</summary>
   
 <!--START_SECTION:waka-->
-![Code Time](http://img.shields.io/badge/Code%20Time-1%2C711%20hrs%2034%20mins-blue?style=flat)
+![Code Time](http://img.shields.io/badge/Code%20Time-1%2C716%20hrs%2041%20mins-blue?style=flat)
 
-![Lines of code](https://img.shields.io/badge/%EC%A0%80%EB%8A%94%20%EC%97%AC%ED%83%9C%EA%B9%8C%EC%A7%80%20-2.21%20million%20%EC%A4%84%EC%9D%98%20%EC%BD%94%EB%93%9C%EB%A5%BC%20%EC%9E%91%EC%84%B1%ED%96%88%EC%96%B4%EC%9A%94.-blue?style=flat)
+![Lines of code](https://img.shields.io/badge/%EC%A0%80%EB%8A%94%20%EC%97%AC%ED%83%9C%EA%B9%8C%EC%A7%80%20-3.27%20million%20%EC%A4%84%EC%9D%98%20%EC%BD%94%EB%93%9C%EB%A5%BC%20%EC%9E%91%EC%84%B1%ED%96%88%EC%96%B4%EC%9A%94.-blue?style=flat)
 
 **저는 아침형 인간이에요. 🐤** 
 
 ```text
-🌞 아침                     1062 commits        ███░░░░░░░░░░░░░░░░░░░░░░   12.64 % 
-🌆 낮　                     4273 commits        █████████████░░░░░░░░░░░░   50.86 % 
-🌃 저녁                     2319 commits        ███████░░░░░░░░░░░░░░░░░░   27.60 % 
-🌙 밤　                     747 commits         ██░░░░░░░░░░░░░░░░░░░░░░░   08.89 % 
+🌞 아침                     1429 commits        ███░░░░░░░░░░░░░░░░░░░░░░   11.15 % 
+🌆 낮　                     7152 commits        ██████████████░░░░░░░░░░░   55.82 % 
+🌃 저녁                     3100 commits        ██████░░░░░░░░░░░░░░░░░░░   24.19 % 
+🌙 밤　                     1132 commits        ██░░░░░░░░░░░░░░░░░░░░░░░   08.83 % 
 ```
 
 
@@ -51,23 +51,23 @@ Product Engineer @ Square \
 🕑︎ Timezone: Asia/Seoul
 
 💬 프로그래밍 언어들: 
-Markdown                 7 hrs 6 mins        █████████░░░░░░░░░░░░░░░░   36.32 % 
-TypeScript               4 hrs 25 mins       ██████░░░░░░░░░░░░░░░░░░░   22.62 % 
-Other                    2 hrs 28 mins       ███░░░░░░░░░░░░░░░░░░░░░░   12.61 % 
-Kotlin                   2 hrs 22 mins       ███░░░░░░░░░░░░░░░░░░░░░░   12.11 % 
-YAML                     1 hr 58 mins        ███░░░░░░░░░░░░░░░░░░░░░░   10.13 % 
+Markdown                 8 hrs 26 mins       ██████████░░░░░░░░░░░░░░░   41.11 % 
+TypeScript               4 hrs 50 mins       ██████░░░░░░░░░░░░░░░░░░░   23.60 % 
+Other                    2 hrs 25 mins       ███░░░░░░░░░░░░░░░░░░░░░░   11.80 % 
+YAML                     1 hr 58 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   09.65 % 
+Kotlin                   1 hr 25 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   06.91 % 
 
 🔥 에디터들: 
-VS Code                  10 hrs 24 mins      █████████████░░░░░░░░░░░░   53.19 % 
-Claude Code              9 hrs 8 mins        ████████████░░░░░░░░░░░░░   46.74 % 
+VS Code                  10 hrs 24 mins      █████████████░░░░░░░░░░░░   50.70 % 
+Claude Code              10 hrs 6 mins       ████████████░░░░░░░░░░░░░   49.23 % 
 Antigravity              0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.07 % 
 
 💻 운영 체제들: 
-Mac                      19 hrs 33 mins      █████████████████████████   100.00 % 
+Mac                      20 hrs 32 mins      █████████████████████████   100.00 % 
 ```
 
 
- Last Updated on 24/12/2026 23:14:26 UTC
+ Last Updated on 25/12/2026 23:11:42 UTC
 <!--END_SECTION:waka-->
 
 </details>
